@@ -1,0 +1,13 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/VRTargetRush/Scenes/VRTargetRush.unity
+    guid: 3118461c7bb801d4488553398d98f380
+  m_configObjects:
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 068ac178cc53c5648b595f6216c364a6, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: b5d1e171490d0864a82ea31fa146a039, type: 2}
