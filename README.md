@@ -84,7 +84,7 @@ In Beat Rush, targets are stationary and ammo is unlimited. **Shoot when the rin
 - Code: `Assets/VRTargetRush/Scripts/` (Beat Rush systems in `Scripts/BeatRush/`)
 - The menu item **VR Target Rush → Build Game Scene** regenerates the scene, prefabs and materials (`Assets/VRTargetRush/Editor/VRTargetRushBuilder.cs`).
 - Detailed technical notes: [`Assets/VRTargetRush/README.md`](Assets/VRTargetRush/README.md)
-- Capstone report: [`Report/BeatRush_Capstone_Report.pdf`](Report/BeatRush_Capstone_Report.pdf)
+- Diagrams and figures from the capstone report: [`Report/figures/`](Report/figures)
 
 ## Author
 

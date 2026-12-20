@@ -45,3 +45,9 @@ sysinfo.txt
 # OS
 .DS_Store
 Thumbs.db
+
+# Reports containing student IDs (kept locally, not published)
+/Breach Report/
+/BreachReportScreenshots/
+/Report/*.pdf
+/Report/*.docx
